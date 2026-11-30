@@ -1,0 +1,9 @@
+# BlitzHash Cloud Cost Cutter
+
+> Zero-dependency Node CLI that reads Vercel, Supabase and AWS usage/billing export files and explains the waste in plain English (oversized databases, idle projects, wasteful functions/bandwidth, forgotten add-ons) with estimated monthly savings and a self-hosting estimate. No logins, no keys, nothing uploaded.
+
+An AI agent asked to use this should follow AGENTS.md: detect providers, have the user export usage files (docs/EXPORTS.md), run `npx -y github:blitzhash360-web/blitzhash-cloud-cost-cutter <files> --markdown COST-REPORT.md`, map findings to repo vs dashboard changes, apply repo changes with consent, report.
+
+- [AGENTS.md](https://github.com/blitzhash360-web/blitzhash-cloud-cost-cutter/blob/main/AGENTS.md): full procedure and Definition of done
+- [docs/EXPORTS.md](https://github.com/blitzhash360-web/blitzhash-cloud-cost-cutter/blob/main/docs/EXPORTS.md): how to get each usage file
+- [docs/PRICING.md](https://github.com/blitzhash360-web/blitzhash-cloud-cost-cutter/blob/main/docs/PRICING.md): price sources

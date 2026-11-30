@@ -14,6 +14,14 @@ You built your app with Lovable, Bolt, Replit, Cursor or v0, put it on Vercel an
 ![Cost Cutter demo output](docs/screenshot.png)
 <sub>Real output of `--demo --brief --top 10` on the sample files in [fixtures/demo](fixtures/demo).</sub>
 
+## Using an AI coding agent? Paste this prompt
+
+```text
+Use https://github.com/blitzhash360-web/blitzhash-cloud-cost-cutter to review this project's cloud costs by following its AGENTS.md completely (every step, not just the install), then run the verification steps and tell me the results.
+```
+
+Works with Cursor, Claude Code, Codex, Copilot, Windsurf and other agents that read [`AGENTS.md`](AGENTS.md), which holds the full step-by-step procedure, a Definition of done and rollback steps.
+
 ## Quick start (3 steps)
 
 You need [Node.js 18 or newer](https://nodejs.org). Nothing else.
