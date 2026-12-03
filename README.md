@@ -93,9 +93,9 @@ This tool finds the obvious waste. Cutting a bill safely, without slowing the ap
 - **Self-hosting safely:** hardening, tested backups and restores, updates, secrets and an on-call plan. Our [Supabase self-host kit](https://github.com/blitzhash360-web/blitzhash-supabase-selfhost-kit) is a starting point.
 - **Monitoring:** spend alerts, budgets and dashboards so the next surprise shows up in a day, not on the invoice.
 
-Want a senior team to look at it? Get a [free assessment at blitzhash.com](https://blitzhash.com), or start with the free 15-minute launch review call: we look at your AI-built app and tell you what's risky.
+Want a senior team to look at it? Book a [15-minute launch review](https://blitzhash.com/check?utm_source=github&utm_medium=readme&utm_campaign=blitzhash-cloud-cost-cutter): we look at your AI-built app and tell you what's risky.
 
-## More free BlitzHash tools
+## More free and open-source BlitzHash tools
 
 - [blitzhash-launch-ready-check](https://github.com/blitzhash360-web/blitzhash-launch-ready-check): scan your live URL for security headers, leaked keys and launch basics. Score out of 100.
 - [blitzhash-supabase-selfhost-kit](https://github.com/blitzhash360-web/blitzhash-supabase-selfhost-kit): self-host Supabase with hardening and backups when the estimate above makes sense.
@@ -127,4 +127,4 @@ MIT. See [LICENSE](LICENSE).
 
 ---
 
-Built by BlitzHash: need a senior team to check or scale your AI-built app? Free assessment at https://blitzhash.com
+Want a person to read your results? 15-minute launch review: [blitzhash.com/check?utm_source=github&utm_medium=readme&utm_campaign=blitzhash-cloud-cost-cutter](https://blitzhash.com/check?utm_source=github&utm_medium=readme&utm_campaign=blitzhash-cloud-cost-cutter)
